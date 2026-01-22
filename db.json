@@ -1,0 +1,49 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "Future of Fintech",
+      "category": [
+        "FINANCE",
+        "TECH"
+      ],
+      "description": "Exploring how AI and blockchain are reshaping financial services",
+      "date": "2026-01-11T09:12:45.120Z",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg",
+      "content": "The intersection of finance and technology has never been more vibrant. As we look towards 2024, the role of the Chartered Accountant is evolving from mere bookkeeping to strategic financial analysis powered by AI. Automation is no longer a buzzword; it's a reality. Routine tasks like data entry, reconciliation, and payroll processing are being automated at an unprecedented pace."
+    },
+    {
+      "id": 2,
+      "title": "Ace Your CA Finals",
+      "category": [
+        "CAREER"
+      ],
+      "description": "Strategies and study plans to help you clear your exams in the first attempt.",
+      "date": "2026-01-20T10:00:00.000Z",
+      "coverImage": "https://images.pexels.com/photos/3769118/pexels-photo-3769118.jpeg",
+      "content": "Preparing for CA Finals requires a disciplined approach. Start with a clear schedule, focus on conceptual clarity, and practice mock tests regularly. Time management is key during the exam."
+    },
+    {
+      "title": "SoftSkills for auditors",
+      "description": "Mastering communication and developing skills both verbally and written way",
+      "content": "This blog is for softskills we have to learn for our development \n",
+      "coverImage": "https://drive.google.com/file/d/1GDx8wyTUEcTz6tOtB59PJuIyO9U9IPK_/view?usp=sharing",
+      "category": [
+        "Skills"
+      ],
+      "date": "2026-01-22T13:40:14.889Z",
+      "id": 3
+    },
+    {
+      "title": "Small Tech Habits That Make Life Easier",
+      "description": "Technology doesn’t have to be complicated. Sometimes, small digital habits can save hours of time and stress.",
+      "content": "What to write about\n\nUsing notes apps instead of paper\n\nKeeping digital photos organized\n\nBacking up files regularly\n\nUsing cloud storage smartly\n\nManaging passwords safely\n\nUsing basic shortcuts to save time\n\n🔹 Why this works\n\nRelatable to everyone\n\nNo technical knowledge needed\n\nPerfect for beginners & general readers\n\nEasy to write and expand",
+      "coverImage": "https://image2url.com/r2/default/images/1769089527632-47e35c83-c208-44c4-be1a-d7a63beffb52.jpg",
+      "category": [
+        "General"
+      ],
+      "date": "2026-01-22T13:45:39.885Z",
+      "id": 4
+    }
+  ]
+}
